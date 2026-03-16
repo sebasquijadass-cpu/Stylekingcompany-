@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style King Company | Servicios de Belleza a Domicilio</title>
+<style>
+body{font-family:Arial, sans-serif;margin:0;background:#0f0f0f;color:white}
+header{background:black;padding:40px;text-align:center}
+header h1{margin:0;font-size:40px}
+header p{color:#ccc}
+section{padding:50px 20px;max-width:1000px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:#1b1b1b;padding:25px;border-radius:10px}
+.card h3{margin-top:0}
+.btn{display:inline-block;margin-top:15px;padding:12px 20px;background:#caa64b;color:black;text-decoration:none;border-radius:6px;font-weight:bold}
+footer{text-align:center;padding:30px;background:black;color:#aaa}
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;text-decoration:none;font-weight:bold}
+</style>
+</head>
+<body>
+
+<header>
+<h1>STYLE KING COMPANY</h1>
+<p>Servicios profesionales de barbería y belleza a domicilio en Cartagena de Indias</p>
+<a class="btn" href="https://wa.me/573107104466">Reservar por WhatsApp</a>
+</header>
+
+<section>
+<h2>Barbería Profesional</h2>
+<div class="cards">
+<div class="card">
+<h3>Corte y Fade Profesional</h3>
+<p>Cortes modernos con técnicas profesionales de degradado adaptadas a tu estilo.</p>
+</div>
+<div class="card">
+<h3>Arreglo de Barba</h3>
+<p>Perfilado, diseño y cuidado de barba para una imagen elegante.</p>
+</div>
+<div class="card">
+<h3>Styling y Peinado</h3>
+<p>Peinados modernos y asesoría de imagen para caballeros.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Servicios a Domicilio</h2>
+<div class="cards">
+<div class="card">
+<h3>Servicio Básico en Casa</h3>
+<p>Corte o arreglo personal sin salir de tu hogar. Ideal para quienes valoran comodidad.</p>
+</div>
+<div class="card">
+<h3>Atención Personalizada</h3>
+<p>Servicio exclusivo con asesoría de estilo según tu tipo de rostro y cabello.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Servicios para Eventos</h2>
+<div class="cards">
+<div class="card">
+<h3>Bodas</h3>
+<p>Preparación de novio, familiares y acompañantes para el gran día.</p>
+</div>
+<div class="card">
+<h3>Eventos y Shows</h3>
+<p>Servicios de imagen para eventos sociales, fiestas o presentaciones.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Servicios para Mujeres</h2>
+<div class="cards">
+<div class="card">
+<h3>Peinados</h3>
+<p>Peinados elegantes para eventos, sesiones de fotos o celebraciones.</p>
+</div>
+<div class="card">
+<h3>Maquillaje</h3>
+<p>Maquillaje profesional realizado por especialistas para resaltar tu belleza.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Ubicación</h2>
+<p>Cartagena de Indias, Colombia</p>
+<p>Reservas por WhatsApp: <strong>310 710 4466</strong></p>
+</section>
+
+<footer>
+<p>Style King Company - Estilo que se ve, calidad que se siente</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573107104466">WhatsApp</a>
+
+</body>
+</html>
